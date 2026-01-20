@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>คลิปสอนบินโดรนเกษตร | หน้า 4</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:Tahoma,sans-serif;
+  background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+  url("https://images.unsplash.com/photo-1500382017468-9049fed747ef");
+  background-size:cover;
+  background-attachment:fixed;
+  color:#fff;
+}
+
+h1{text-align:center;margin:30px 10px;color:#ffeb3b}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#fff;
+  color:#000;
+  border-radius:16px;
+  padding:15px;
+}
+
+.video-vertical{
+  position:relative;
+  padding-top:177%;
+}
+
+.video-vertical iframe{
+  position:absolute;
+  top:0;left:0;
+  width:100%;height:100%;
+  border-radius:12px;
+}
+
+h3{margin:10px 0 5px;color:#1b5e20}
+p{font-size:14px}
+
+/* ปุ่ม LINE */
+.line-btn{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#06c755;
+  color:#fff;
+  padding:14px 18px;
+  border-radius:50px;
+  cursor:pointer;
+  font-weight:bold;
+  box-shadow:0 4px 10px rgba(0,0,0,.4);
+}
+
+/* popup */
+.popup{
+  display:none;
+  position:fixed;
+  top:0;left:0;
+  width:100%;height:100%;
+  background:rgba(0,0,0,.7);
+}
+.popup-content{
+  background:#fff;
+  color:#000;
+  width:300px;
+  margin:10% auto;
+  padding:20px;
+  border-radius:16px;
+  text-align:center;
+}
+.popup img{width:200px}
+
+/* footer */
+footer{
+  background:#1b5e20;
+  padding:20px;
+  text-align:center;
+  margin-top:40px;
+}
+footer p{margin:5px 0;color:#fff}
+
+.nav{
+  text-align:center;
+  margin:20px;
+}
+.nav a{
+  color:#ffeb3b;
+  margin:0 10px;
+  text-decoration:none;
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎥 คลิปรวมการเรียนการสอนแต่ละพื้นที่ (หน้า 4)</h1>
+
+<div class="container">
+
+  <div class="card">
+    <div class="video-vertical">
+      <iframe src="c:\Users\ADMIN7\Downloads\video utsc\p1.mp4" allowfullscreen></iframe>
+    </div>
+    <h3>การเรียนการสอนเกี่ยวกับโดรนเบื้องต้น</h3>
+    <p>“โครงการยกระดับทักษะเกษตรกรเพื่อรองรับการขอใบอนุญาตการบินโดรน”</p>
+  </div>
+
+  <div class="card">
+    <div class="video-vertical">
+      <iframe src="c:\Users\ADMIN7\Downloads\video utsc\p2.mp4" allowfullscreen></iframe>
+    </div>
+    <h3>การเรียนการสอนภาคปฏิบัติ</h3>
+    <p>“โครงการยกระดับทักษะเกษตรกร เพื่อรองรับการขอใบอนุญาตการบินโดรน✨”</p>
+  </div>
+
+</div>
+
+<div class="nav">
+  <a href="c:\Users\ADMIN7\OneDrive\Desktop\index.html">Home</a>
+  <a href="c:\Users\ADMIN7\OneDrive\Desktop\page3-1.html">1</a>
+  <a href="c:\Users\ADMIN7\OneDrive\Desktop\page3-2.html">2</a>
+  <a href="c:\Users\ADMIN7\OneDrive\Desktop\page3-3.html">3</a>
+  <a href="c:\Users\ADMIN7\OneDrive\Desktop\page3-4.html">4</a>
+  <a href="c:\Users\ADMIN7\OneDrive\Desktop\page3-5.html">5</a>
+</div>
+
+
+<div class="line-btn" onclick="openPopup()">📲 หากสนใจ คลิ๊ก ⬅</div>
+
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <h3>สแกน LINE เพื่อสมัครเรียน</h3>
+    <img src="c:\Users\ADMIN7\Downloads\line ad.jpg">
+    <p>LINE ID : @utsc001</p>
+    <button onclick="closePopup()">ปิด</button>
+  </div>
+</div>
+
+<footer>
+  <p>📞 095-981-8343</p>
+  <p>LINE : @utsc001</p>
+  <p>✉️ utsc.workgroup@gmail.com</p>
+</footer>
+
+<script>
+function openPopup(){document.getElementById("popup").style.display="block";}
+function closePopup(){document.getElementById("popup").style.display="none";}
+</script>
+
+</body>
+</html>
